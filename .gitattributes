@@ -1,0 +1,17 @@
+# Binary files
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+
+# Text files
+*.md text
+*.go text
+*.mod text
+*.sum text
+*.yml text
+*.yaml text
+
+# Keep Unix line endings in shell scripts
+*.sh text eol=lf
+Makefile text eol=lf
