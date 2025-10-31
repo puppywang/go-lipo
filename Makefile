@@ -35,6 +35,7 @@ build-all:
 	GOOS=darwin GOARCH=arm64 go build -o dist/lipo-darwin-arm64 main.go
 	GOOS=linux GOARCH=amd64 go build -o dist/lipo-linux-amd64 main.go
 	GOOS=linux GOARCH=arm64 go build -o dist/lipo-linux-arm64 main.go
+	GOOS=windows GOARCH=amd64 go build -o dist/lipo-windows-amd64.exe main.go
 
 # 显示帮助信息
 help:
